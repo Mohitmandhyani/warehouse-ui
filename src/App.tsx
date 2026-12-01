@@ -15,6 +15,7 @@ import {
   Moon,
   Sun,
   LogOut,
+  ChartNoAxesCombined,
 } from "lucide-react";
 import "./App.css";
 import {
@@ -580,7 +581,7 @@ function App() {
     { label: "Warehouse", icon: Warehouse, roles: ["Admin", "Technician", "Auditor"] },
     { label: "Inventory", icon: Package, roles: ["Admin", "Technician", "Auditor"] },
     { label: "Activity", icon: Activity, roles: ["Admin", "Technician", "Auditor"] },
-    { label: "Auditor", icon: Activity, roles: ["Admin", "Auditor"] },
+    { label: "Auditor", icon: ChartNoAxesCombined, roles: ["Admin", "Auditor"] },
     { label: "Settings", icon: Settings, roles: ["Admin"] },
   ];
 
@@ -688,7 +689,9 @@ function App() {
               <Icon size={17} strokeWidth={1.8} />
               <span>{label}</span>
               {label === "Activity" && (
-                <span className="nav-count">3</span>
+                <span className="nav-count">
+                  {operations.length}
+                </span>
               )}
             </button>
           ))}
