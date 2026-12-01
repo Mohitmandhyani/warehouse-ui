@@ -290,3 +290,24 @@ Developed as a full-stack warehouse management system project.
 ## 📜 License
 
 This project was created for educational and evaluation purposes.
+
+## 📚 Additional Documentation
+
+- [System Design](DESIGN.md) — Architecture, design decisions, data flow and technical details.
+- [AI Usage Disclosure](AI_USAGE.md) — AI assistance used during project development.
+
+## ⚙️ Backend Setup
+
+The frontend requires the Django REST API backend to be running.
+
+Backend repository: [warehouse-api](https://github.com/Mohitmandhyani/warehouse-api)
+
+To set up the backend locally:
+
+1. Clone the backend repository.
+2. Follow the backend README instructions to configure the environment.
+3. Install the backend dependencies.
+4. Apply database migrations and seed the database.
+5. Start the Django development server.
+
+Configure the frontend API base URL using `VITE_API_BASE_URL` if needed. See the backend repository README for detailed backend setup instructions.
