@@ -759,7 +759,9 @@ function App() {
               {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
               <span>{theme === "dark" ? "Light" : "Dark"}</span>
             </button>
-            <div className="topbar-avatar">AD</div>
+            <div className="topbar-avatar">
+              {username ? username.slice(0, 2).toUpperCase() : "AD"}
+            </div>
           </div>
         </header>
         <div className="dashboard">
